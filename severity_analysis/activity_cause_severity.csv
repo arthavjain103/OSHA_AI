@@ -1,0 +1,71 @@
+Activity,Cause,Fatal,Nonfatal,Total,Fatal_Percentage
+Concrete/formwork,Caught-in/between,3,1,4,75.0
+Concrete/formwork,Fall from height,5,5,10,50.0
+Concrete/formwork,Other,5,0,5,100.0
+Concrete/formwork,Struck-by,2,1,3,66.67
+Concrete/formwork,Unknown,4,0,4,100.0
+Demolition,Caught-in/between,4,0,4,100.0
+Demolition,Electrocution,1,1,2,50.0
+Demolition,Fall from height,8,5,13,61.54
+Demolition,Other,6,3,9,66.67
+Demolition,Slip/trip,1,1,2,50.0
+Demolition,Struck-by,4,0,4,100.0
+Demolition,Unknown,3,3,6,50.0
+Drilling,Caught-in/between,4,4,8,50.0
+Drilling,Electrocution,1,0,1,100.0
+Drilling,Fall from height,1,1,2,50.0
+Drilling,Fire/explosion,0,2,2,0.0
+Drilling,Other,1,0,1,100.0
+Drilling,Struck-by,3,2,5,60.0
+Drilling,Unknown,3,2,5,60.0
+Excavation,Caught-in/between,37,9,46,80.43
+Excavation,Electrocution,1,1,2,50.0
+Excavation,Fall from height,7,3,10,70.0
+Excavation,Fire/explosion,1,0,1,100.0
+Excavation,Other,11,0,11,100.0
+Excavation,Struck-by,14,5,19,73.68
+Excavation,Unknown,14,5,19,73.68
+Lifting,Caught-in/between,1,2,3,33.33
+Lifting,Electrocution,0,1,1,0.0
+Lifting,Fall from height,6,2,8,75.0
+Lifting,Other,0,1,1,0.0
+Lifting,Unknown,2,0,2,100.0
+Material handling,Caught-in/between,30,40,70,42.86
+Material handling,Electrocution,8,0,8,100.0
+Material handling,Fall from height,28,25,53,52.83
+Material handling,Fire/explosion,2,1,3,66.67
+Material handling,Other,27,7,34,79.41
+Material handling,Slip/trip,4,10,14,28.57
+Material handling,Struck-by,52,21,73,71.23
+Material handling,Unknown,35,16,51,68.63
+Other,Caught-in/between,153,457,610,25.08
+Other,Electrocution,112,31,143,78.32
+Other,Fall from height,328,169,497,66.0
+Other,Fire/explosion,36,30,66,54.55
+Other,Other,265,56,321,82.55
+Other,Slip/trip,32,63,95,33.68
+Other,Struck-by,266,88,354,75.14
+Other,Unknown,284,218,502,56.57
+Roofing,Caught-in/between,0,2,2,0.0
+Roofing,Electrocution,6,0,6,100.0
+Roofing,Fall from height,95,36,131,72.52
+Roofing,Fire/explosion,1,0,1,100.0
+Roofing,Other,9,2,11,81.82
+Roofing,Slip/trip,4,7,11,36.36
+Roofing,Struck-by,4,3,7,57.14
+Roofing,Unknown,13,2,15,86.67
+Unknown,Caught-in/between,108,159,267,40.45
+Unknown,Electrocution,41,7,48,85.42
+Unknown,Fall from height,198,96,294,67.35
+Unknown,Fire/explosion,31,19,50,62.0
+Unknown,Other,210,44,254,82.68
+Unknown,Slip/trip,24,32,56,42.86
+Unknown,Struck-by,160,41,201,79.6
+Unknown,Unknown,221,125,346,63.87
+Welding,Caught-in/between,1,3,4,25.0
+Welding,Electrocution,2,0,2,100.0
+Welding,Fall from height,2,4,6,33.33
+Welding,Fire/explosion,10,2,12,83.33
+Welding,Other,2,0,2,100.0
+Welding,Struck-by,2,0,2,100.0
+Welding,Unknown,2,7,9,22.22

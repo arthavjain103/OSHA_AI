@@ -1,0 +1,16 @@
+Activity,Cause,Fatal,Nonfatal,Total,Fatal_Percentage
+Other,Fall from height,328,169,497,66.0
+Other,Unknown,284,218,502,56.57
+Other,Struck-by,266,88,354,75.14
+Other,Other,265,56,321,82.55
+Unknown,Unknown,221,125,346,63.87
+Unknown,Other,210,44,254,82.68
+Unknown,Fall from height,198,96,294,67.35
+Unknown,Struck-by,160,41,201,79.6
+Other,Caught-in/between,153,457,610,25.08
+Other,Electrocution,112,31,143,78.32
+Unknown,Caught-in/between,108,159,267,40.45
+Roofing,Fall from height,95,36,131,72.52
+Material handling,Struck-by,52,21,73,71.23
+Unknown,Electrocution,41,7,48,85.42
+Excavation,Caught-in/between,37,9,46,80.43
