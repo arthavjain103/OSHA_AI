@@ -53,12 +53,6 @@ venv.bak/
 *.onnx
 *.safetensors
 
-
-
-# RAG data
-rag/data/
-rag/*.pkl
-
 # Logs
 *.log
 logs/
