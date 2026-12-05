@@ -1,0 +1,51 @@
+summary_nr,Cause_a,Activity_a,Missing Control_a,Equipment_a,Cause_b,Activity_b,Missing Control_b,Equipment_b
+220954754,Caught-in/between,Material handling,Not stated,Vehicle,Caught-in/between,Lifting,Not stated,Vehicle
+220954523,Caught-in/between,Unknown,Not stated,Vehicle,Caught-in/between,Material handling,Not stated,Vehicle
+220952006,Struck-by,Other,Not stated,None stated,Struck-by,Other,Not stated,None stated
+220945265,Caught-in/between,Material handling,Not stated,Vehicle,Caught-in/between,Material handling,Not stated,Vehicle
+220942650,Caught-in/between,Excavation,Other,None stated,Caught-in/between,Excavation,Other,None stated
+220951826,Other,Other,Not stated,Power tools,Caught-in/between,Other,Electrical isolation,Power tools
+220943682,Caught-in/between,Other,Not stated,Other,Caught-in/between,Other,Not stated,Other
+220944763,Struck-by,Unknown,Not stated,Vehicle,Struck-by,Material handling,Load securing,Vehicle
+220938062,Caught-in/between,Unknown,Not stated,Other,Caught-in/between,Unknown,Not stated,Other
+220980106,Fall from height,Other,Not stated,None stated,Fall from height,Other,Not stated,None stated
+220940019,Caught-in/between,Drilling,Not stated,Power tools,Caught-in/between,Drilling,Not stated,Power tools
+220977011,Fall from height,Other,Not stated,None stated,Fall from height,Other,Barricading,None stated
+220977979,Fall from height,Other,Not stated,"Scaffold, Other",Fall from height,Other,Not stated,Scaffold
+220945240,Caught-in/between,Other,Not stated,Other,Caught-in/between,Other,Not stated,Other
+220933949,Caught-in/between,Material handling,Machine guarding,Other,Caught-in/between,Material handling,Machine guarding,Other
+220933030,Other,Unknown,Not stated,Vehicle,Fall from height,Material handling,Not stated,Vehicle
+220965115,Other,Other,Machine guarding,Power tools,Other,Other,Machine guarding,Power tools
+220949440,Struck-by,Other,Not stated,"Crane, Other",Caught-in/between,Other,Not stated,"Crane, Power tools"
+220921365,Fall from height,Concrete/formwork,Other,None stated,Fall from height,Concrete/formwork,Not stated,None stated
+220922298,Other,Lifting,Other,None stated,Other,Lifting,Other,None stated
+220921175,Caught-in/between,Other,Not stated,Vehicle,Caught-in/between,Material handling,Barricading,Vehicle
+220939706,Fall from height,Unknown,Not stated,Ladder,Fall from height,Unknown,Not stated,Ladder
+220900799,Other,Other,Not stated,Other,Other,Other,Not stated,Vehicle
+220900278,Struck-by,Material handling,Not stated,"Vehicle, Other",Struck-by,Material handling,Load securing,Vehicle
+220896773,Caught-in/between,Unknown,Not stated,Other,Caught-in/between,Unknown,Not stated,Other
+220898555,Other,Other,Not stated,Other,Other,Other,Not stated,Other
+220897078,Caught-in/between,Concrete/formwork,Not stated,Vehicle,Caught-in/between,Concrete/formwork,Not stated,Vehicle
+220893879,Caught-in/between,Other,Not stated,Vehicle,Other,Other,Not stated,Vehicle
+220919757,Struck-by,Other,Not stated,Other,Struck-by,Other,Not stated,Power tools
+220862502,Other,Material handling,Not stated,None stated,Other,Material handling,Not stated,None stated
+220860530,Caught-in/between,Excavation,Not stated,None stated,Caught-in/between,Excavation,Not stated,None stated
+220873038,Caught-in/between,Excavation,Not stated,None stated,Caught-in/between,Excavation,Not stated,None stated
+220850705,Caught-in/between,Other,Not stated,Power tools,Caught-in/between,Other,Electrical isolation,Power tools
+220864995,Other,Material handling,Not stated,None stated,Other,Material handling,Not stated,None stated
+220845291,Struck-by,Material handling,Not stated,Vehicle,Struck-by,Material handling,Not stated,Vehicle
+220853626,Struck-by,Excavation,Not stated,Excavator,Struck-by,Excavation,Not stated,Excavator
+220836449,Struck-by,Demolition,Not stated,Power tools,Struck-by,Demolition,Not stated,Power tools
+220832299,Fall from height,Other,Not stated,None stated,Fall from height,Other,Not stated,None stated
+220841258,Slip/trip,Other,Not stated,Other,Slip/trip,Other,Barricading,None stated
+220860084,Struck-by,Other,Not stated,None stated,Struck-by,Other,Not stated,None stated
+220819353,Other,Unknown,Not stated,Other,Other,Unknown,Not stated,Other
+220813620,Fall from height,Roofing,Not stated,None stated,Fall from height,Roofing,Not stated,None stated
+220827133,Other,Other,Not stated,None stated,Other,Other,Not stated,None stated
+220807986,Struck-by,Other,Not stated,None stated,Struck-by,Other,Not stated,None stated
+220799860,Struck-by,Other,Not stated,Vehicle,Struck-by,Material handling,Not stated,Vehicle
+220794143,Fall from height,Other,Not stated,Ladder,Fall from height,Other,Not stated,Ladder
+220792279,Fall from height,Other,Not stated,Ladder,Electrocution,Other,Electrical isolation,Ladder
+220791545,Struck-by,Other,Not stated,Vehicle,Caught-in/between,Other,Not stated,Vehicle
+220790976,Struck-by,Other,Not stated,None stated,Struck-by,Other,Not stated,None stated
+220778955,Fall from height,Other,Fall protection,Other,Fall from height,Roofing,Fall protection,None stated

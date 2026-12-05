@@ -1,0 +1,31 @@
+summary_nr,Cause_gold,Activity_gold,Equipment_gold,Missing Control_gold,Evidence,Confidence,Cause_pred,Activity_pred,Equipment_pred,Missing Control_pred,Cause_correct,Activity_correct,Equipment_correct,Missing Control_correct
+220890891,Other,Other,Vehicle,Other,He was not wearing a seat belt,Medium,Other,Other,Vehicle,Other,True,True,True,True
+220801393,Caught-in/between,Excavation,None stated,Not stated,the sidewall caved in burying the employee completely,High,Caught-in/between,Excavation,None stated,Not stated,True,True,True,True
+220927362,Caught-in/between,Other,Power press,Not stated,right hand was in the point of operation when the foot pedal was accidently depressed,High,Caught-in/between,Other,Power press,Not stated,True,True,True,True
+220893473,Fall from height,Other,Ladder,Not stated,fell from a ladder and suffered a broken leg,Medium,Fall from height,Other,Ladder,Not stated,True,True,True,True
+220922173,Electrocution,Other,Ladder,Not stated,came into contact with an energized circuit,Medium,Electrocution,Other,Ladder,Not stated,True,True,True,True
+220946784,Fall from height,Other,Ladder,Not stated,"The employee fell from the ladder, fracturing his left heel",High,Fall from height,Other,Ladder,Not stated,True,True,True,True
+220950877,Caught-in/between,Other,Other,Not stated,caught his thumb between two parts,High,Caught-in/between,Other,Other,Not stated,True,True,True,True
+220937114,Caught-in/between,Other,Other,Not stated,both of his hands became stuck in the ejector chain,High,Caught-in/between,Other,Other,Not stated,True,True,True,True
+220819759,Fall from height,Other,None stated,Not stated,fell through a skylight to a concrete floor,High,Fall from height,Other,None stated,Not stated,True,True,True,True
+220902787,Struck-by,Other,Vehicle,Not stated,was run over by the back left trailer wheels,High,Struck-by,Other,Vehicle,Not stated,True,True,True,True
+220975502,Electrocution,Demolition,None stated,Electrical isolation,Electrical power in the building had not been shut off,High,Electrocution,Demolition,None stated,Electrical isolation,True,True,True,True
+220825582,Struck-by,Unknown,None stated,Not stated,struck in the back of the head by an alder tree,Medium,Struck-by,Unknown,None stated,Not stated,True,True,True,True
+220942767,Other,Other,Other,Not stated,"was burned by the hot water on his wrists, hands, cheek and forehead",Medium,Other,Other,Other,Not stated,True,True,True,True
+220888218,Electrocution,Other,None stated,Electrical isolation,made contact with a live wire energized to 277 Volts,Medium,Electrocution,Other,None stated,Not stated,True,True,True,False
+220785786,Struck-by,Demolition,None stated,Not stated,"The shift caused the roof to collapse, crushing and killing Employee #1",Medium,Other,Demolition,None stated,Not stated,False,True,True,True
+220947857,Slip/trip,Other,Ladder,Not stated,his foot came into contact with the caster of a cart,Medium,Slip/trip,Other,Ladder,Not stated,True,True,True,True
+220942361,Fall from height,Other,Other,Fall protection,climbed out of the scissor lift before tying off to an anchor point,High,Fall from height,Other,Other,Fall protection,True,True,True,True
+220928006,Fall from height,Other,Ladder,Not stated,The employee lost his balance and fell to the concrete floor below,High,Fall from height,Other,Ladder,Not stated,True,True,True,True
+220875090,Caught-in/between,Other,Vehicle,Not stated,pinned him between his truck and another parked truck,High,Caught-in/between,Unknown,Vehicle,Not stated,True,False,True,True
+220925267,Caught-in/between,Other,Other,Not stated,got his hand caught in the pulley/belt mechanism,High,Caught-in/between,Other,Other,Not stated,True,True,True,True
+220930622,Fall from height,Other,None stated,Not stated,jumped from the roof and fractured a vertebrae,Medium,Fall from height,Other,None stated,Not stated,True,True,True,True
+220852941,Electrocution,Other,Vehicle,Not stated,made contact with the electrical power line which energized the truck,High,Electrocution,Other,Vehicle,Not stated,True,True,True,True
+220921167,Fall from height,Material handling,None stated,Not stated,unloading a customer order from an elevated height,High,Fall from height,Material handling,None stated,Not stated,True,True,True,True
+220924278,Slip/trip,Other,None stated,Not stated,tripped over electrical cords plugged into one of the machines,High,Slip/trip,Other,None stated,Not stated,True,True,True,True
+220891063,Other,Unknown,None stated,Not stated,possibly due to heat stress,Low,Other,Unknown,None stated,Not stated,True,True,True,True
+220944961,Caught-in/between,Other,Other,Not stated,fingers were caught-in the gate,High,Caught-in/between,Other,Other,Not stated,True,True,True,True
+220906952,Unknown,Unknown,None stated,Not stated,displaying seizure like symptoms,Low,Unknown,Unknown,None stated,Not stated,True,True,True,True
+220949622,Other,Other,Other,Not stated,causing iron to pour out of the front of the quadrant ladle,Medium,Caught-in/between,Other,Other,Not stated,False,True,True,True
+220787808,Other,Other,Vehicle,Not stated,The mower landed on top of the employee and he was killed,Medium,Struck-by,Other,Vehicle,Not stated,False,True,True,True
+220908412,Fall from height,Other,None stated,Not stated,fell approximately 40 feet off the roof,High,Fall from height,Other,None stated,Not stated,True,True,True,True

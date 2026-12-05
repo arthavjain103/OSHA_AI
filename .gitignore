@@ -53,12 +53,7 @@ venv.bak/
 *.onnx
 *.safetensors
 
-# Outputs and predictions
-outputs/*.csv
-prediction/*.csv
-severity_analysis/figures/*.png
-severity_analysis/figures/*.jpg
-severity_analysis/figures/*.pdf
+
 
 # RAG data
 rag/data/
