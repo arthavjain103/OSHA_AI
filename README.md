@@ -196,6 +196,17 @@ This system:
 - Keeps sensitive safety data on-premises with open-weight models
 - Turns reactive incident databases into proactive safety tools
 
+
+### Why NumPy Instead of FAISS or Pinecone?
+
+For around **4,850 records with 768-dimensional embeddings**, the entire vector matrix takes only about **15 MB** of memory. At this scale, NumPy's direct dot product is sufficient to calculate exact cosine similarity in under 2 ms, without any approximate nearest-neighbor (ANN) recall loss.
+
+We chose NumPy over FAISS because a separate ANN index would add unnecessary complexity and native dependency issues, especially on Windows, without providing a meaningful speed benefit for our current dataset.
+
+Similarly, keeping embeddings local avoids network latency, API key configuration, and cloud costs associated with Pinecone, making the project self-contained and easy to run offline.
+
+**Scalability:** This approach works well for our current dataset. As the number of records grows into hundreds of thousands or millions, we can move to a vector database like **Pinecone** for managed indexing, scalable similarity search, and cloud-based storage. This keeps the current implementation lightweight while leaving room for future growth.
+
 ## Repository Layout
 
 ```
