@@ -96,7 +96,7 @@ Annotation rules that shape the numbers below:
 | Cause                                |         0.880 |     0.840 |
 | Activity                             |         0.860 |     0.802 |
 | Missing Control                      |         0.820 |     0.477 |
-| Equipment (exact set / mean Jaccard) | 0.860 / 0.887 |       n/a |
+| Equipment (exact set / mean Jaccard) | 0.860 / 0.860 |       n/a |
 
 Missing Control has high raw agreement but moderate κ because "Not stated" accounts for 124 of the 150 gold labels; κ penalises agreement that class imbalance would produce by chance.
 
@@ -108,9 +108,9 @@ Missing Control has high raw agreement but moderate κ because "Not stated" acco
 |                 | Macro-F1           |     0.723 | **0.790** |
 | Activity        | Accuracy           |     0.553 | **0.640** |
 |                 | Macro-F1           | **0.487** |     0.413 |
-| Equipment       | Exact-set accuracy |     0.653 | **0.753** |
-|                 | Micro-F1           |     0.722 | **0.834** |
-|                 | Mean Jaccard       |     0.706 | **0.807** |
+| Equipment       | Exact-set accuracy |     0.633 | **0.740** |
+|                 | Micro-F1           |     0.634 | **0.764** |
+|                 | Mean Jaccard       |     0.640 | **0.747** |
 | Missing Control | Accuracy           |     0.840 | **0.907** |
 |                 | Macro-F1           |     0.314 | **0.731** |
 
@@ -150,6 +150,38 @@ The largest raw fatal counts sit in pairs involving "Other" or "Unknown" activit
 - **Missing context:** Short narrative abstracts often lack detail, forcing many labels into "Unknown" or "Other" categories.
 
 **What the data CAN show:** Which activity-cause combinations, when incidents do occur and get reported, most often result in fatalities. This highlights where the consequences are most severe when controls fail.
+
+### Severity Analysis Figures
+
+#### 1. Distribution of Fatal and Nonfatal Incidents
+
+![Severity Distribution](severity_analysis/figures/01_severity_distribution.png)
+
+Over 61% of reported construction incidents in the OSHA dataset resulted in fatalities, highlighting the severe consequences when safety controls fail.
+
+#### 2. Top 10 Activity-Cause Pairs by Fatal Incident Count
+
+![Top Fatal Pairs](severity_analysis/figures/02_top_fatal_pairs.png)
+
+Falls from height during "Other" activities dominate absolute fatal counts, with over 300 deaths, followed by unknown activity-cause combinations.
+
+#### 3. Fatal Incident Percentage: Activity vs Cause Heatmap
+
+![Fatality Heatmap](severity_analysis/figures/03_fatality_heatmap.png)
+
+Excavation caught-in/between incidents show the highest fatality rate at 80.4%, while material handling struck-by incidents result in death 71.2% of the time when reported.
+
+#### 4. Fatal vs Nonfatal Incidents Across Activities
+
+![Activity Severity](severity_analysis/figures/04_activity_severity.png)
+
+Most incidents fall into "Other" or "Unknown" categories, but specific activities like roofing, material handling, and excavation show distinct fatal/nonfatal patterns.
+
+#### 5. Activity-Cause Pairs with Highest Fatal Share
+
+![Highest Fatal Percentage](severity_analysis/figures/05_highest_fatal_percentage.png)
+
+Among well-documented pairs (≥20 reports), excavation caught-in/between leads at 80.4% fatality, followed by roofing falls at 72.5% and material handling struck-by at 71.2%.
 
 Figures are in `severity_analysis/figures/`.
 

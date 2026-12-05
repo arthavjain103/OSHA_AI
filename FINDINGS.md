@@ -18,9 +18,9 @@ This document presents the evaluation results from comparing a TF-IDF baseline w
 |                     | Macro F1     |     0.723 | **0.790** | LLM      |
 | **Activity**        | Accuracy     |     55.3% | **64.0%** | LLM      |
 |                     | Macro F1     | **0.487** |     0.413 | Baseline |
-| **Equipment**       | Exact Match  |     65.3% | **75.3%** | LLM      |
-|                     | Micro F1     |     0.722 | **0.834** | LLM      |
-|                     | Mean Jaccard |     0.706 | **0.807** | LLM      |
+| **Equipment**       | Exact Match  |     63.3% | **74.0%** | LLM      |
+|                     | Micro F1     |     0.634 | **0.764** | LLM      |
+|                     | Mean Jaccard |     0.640 | **0.747** | LLM      |
 | **Missing Control** | Accuracy     |     84.0% | **90.7%** | LLM      |
 |                     | Macro F1     |     0.314 | **0.731** | LLM      |
 
@@ -80,10 +80,10 @@ Activity is the weakest field for both models because most real-world constructi
 
 ### 3. Equipment Prediction (Multi-label) — LLM Much Better
 
-**Winner: LLM** (75.3% exact match vs 65.3%)
+**Winner: LLM** (74.0% exact match vs 63.3%)
 
-- **Micro F1**: 0.834 vs 0.722 (+15.5%)
-- **Mean Jaccard**: 0.807 vs 0.706 (+14.3%)
+- **Micro F1**: 0.764 vs 0.634 (+20.5%)
+- **Mean Jaccard**: 0.747 vs 0.640 (+16.7%)
 
 #### Why LLM Excels:
 
@@ -93,7 +93,7 @@ Activity is the weakest field for both models because most real-world constructi
 
 #### Key Insight:
 
-The 10-point improvement in exact match accuracy is substantial for a multi-label task, showing the LLM's superior contextual understanding.
+The 11-point improvement in exact match accuracy is substantial for a multi-label task, showing the LLM's superior contextual understanding.
 
 ---
 
@@ -134,7 +134,7 @@ Agreement measured on 50 shared records between two independent annotators:
 | --------------- | --------: | --------------: | -------------- |
 | Cause           |     88.0% |           0.840 | Excellent      |
 | Activity        |     86.0% |           0.802 | Excellent      |
-| Equipment       |     86.0% | 0.887 (Jaccard) | Excellent      |
+| Equipment       |     86.0% | 0.860 (Jaccard) | Excellent      |
 | Missing Control |     82.0% |           0.477 | Moderate       |
 
 ### Why Missing Control Has Lower Kappa:
